@@ -1,1 +1,2 @@
 # mimesis
+OPEN REPO I AM NOT RESPONSIBLE
